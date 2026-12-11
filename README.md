@@ -1,4 +1,4 @@
-# aGBA
+# mGBA
 
 <div align="center">
 <img src="res/aGBA.png" alt="aGBA" width="300">
@@ -6,7 +6,7 @@
 
 <br>
 
-aGBA is a GB, GBC, and GBA emulator for Android derived from [mGBA](https://github.com/mgba-emu/mbga) by Vicki Pfau and contributors.
+mGBA is a GB, GBC, and GBA emulator for Android derived from [mGBA](https://github.com/mgba-emu/mbga) by Vicki Pfau and contributors.
 
 - Official mGBA repository: https://github.com/mgba-emu/mgba
 - Official mGBA website: https://mgba.io
