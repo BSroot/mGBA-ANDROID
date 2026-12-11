@@ -1,4 +1,4 @@
-# mGBA
+# mGBA Android
 
 <div align="center">
 <img src="res/aGBA.png" alt="aGBA" width="300">
@@ -6,14 +6,14 @@
 
 <br>
 
-mGBA is a GB, GBC, and GBA emulator for Android derived from [mGBA](https://github.com/mgba-emu/mbga) by Vicki Pfau and contributors.
+mGBA Android is a GB, GBC, and GBA emulator for Android derived from [mGBA](https://github.com/mgba-emu/mbga) by Vicki Pfau and contributors.
 
 - Official mGBA repository: https://github.com/mgba-emu/mgba
 - Official mGBA website: https://mgba.io
 - mGBA is licensed under the [Mozilla Public License 2.0](LICENSE). This repository, including the Android app, is distributed under the same license.
 - [inih](https://github.com/benhoyt/inih) is included under the [New BSD license](mgba/src/third-party/inih/LICENSE.txt).
 
-aGBA is not affiliated with or endorsed by the mGBA project.
+mGBA Android is not affiliated with or endorsed by the mGBA project.
 
 ## Features
 
